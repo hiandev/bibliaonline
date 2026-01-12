@@ -1,0 +1,53 @@
+body {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide Scrollbar but allow scrolling */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 20px);
+}
+
+/* Sepia Mode Overrides */
+.sepia .bg-background-light,
+.sepia .dark\:bg-background-dark {
+    background-color: #f4ecd8 !important;
+}
+
+.sepia .text-slate-900,
+.sepia .dark\:text-slate-100,
+.sepia .dark\:text-white {
+    color: #5b4636 !important;
+}
+
+.sepia .bg-white,
+.sepia .dark\:bg-surface-dark {
+    background-color: #fdf6e3 !important;
+    border-color: #e3d7bf !important;
+}
+
+/* Animations */
+.fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
